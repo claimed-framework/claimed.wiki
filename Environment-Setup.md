@@ -22,7 +22,9 @@ https://www.youtube.com/watch?v=a96rZYdKc7Y
 
 Setup NodeRED Starter Kit
 
+### PLEASE DON'T DELETE THE DEMO FLOW AS YOU NEED IT FOR THE 1st ASSIGNMENT
 https://www.youtube.com/watch?v=laxA-77uFak
+### PLEASE DON'T DELETE THE DEMO FLOW AS YOU NEED IT FOR THE 1st ASSIGNMENT
 
 # for course "Fundamentals of scalable data science" and "Advanced Machine Learning and Signal Processing"
 
