@@ -26,3 +26,8 @@ The UI of IBM Cloud constantly *improves*. So please click on the blue link top/
 
 # 'credentials_1' is not defined
 Please rename credentials_2 to credentials_1
+
+# Is it possible to change the Country/Region, in a already existing account?
+it's complicated in a free tier, it's possible through support but takes long
+
+faster solution, create a new IBM account using another email id
