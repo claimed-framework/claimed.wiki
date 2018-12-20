@@ -31,3 +31,7 @@ Please rename credentials_2 to credentials_1
 it's complicated in a free tier, it's possible through support but takes long
 
 faster solution, create a new IBM account using another email id
+
+# reached monthly quota on Watson IoT Platform / MQTT broker reached
+
+After 200MB you need to wait for 1 month or create a new cloud account using a different email id
