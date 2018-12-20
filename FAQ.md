@@ -20,3 +20,6 @@ I am trying to create an account on the IBM Cloud and when it sends out an email
 
 # Grader error_malformed feedback 
 This error from the grader means that something is totally screwed up and teaching stuff needs to look into this. This often happens of you have print / show statements in the notebook which confuses the grader. We are trying to channel all print statements to /dev/null but sometimes it doesn't work. The grader creates a JSON output but if it is interleaved with print statements coursera gets confused.
+
+# Not able to see "Launch" Button in Cloudant Database
+The UI of IBM Cloud constantly *improves*. So please click on the blue link top/middle of the service details page
