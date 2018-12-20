@@ -1,3 +1,14 @@
 # How do I share a GIST of my notebook
 
 In IBM Watson Studio (dataplatform.ibm.com) open the notebook causing trouble, then click on File->Download as->Notebook (.ipynb). Then open this file in a text editor. Open https://gist.github.com/ and past the contents into the text area. Finally assign a name ending with .ipynb and click on "create secret gist". Then share the link to the GIST in the forum
+
+# No Data in DataBase (washing), by Andreas Schindler
+https://www.coursera.org/learn/ds/discussions/all/threads/NO4eN-rpEeiiEwoT1x1_IA
+
+It seems that for some reason the data limit function prevents getting data to the washing database table. So I hooked up the flatten schema node directly to the database (see screenshot).
+
+Note: To get this work you additionally have to tell your cloudant node that you allow saving other data than msg.payloads by unchecking the checkbox as shown below.
+
+On top of that be aware that this setting will just keep on spamming your database with an unlimited amount of data. So better disconnect your database after having finished the assignment ... :-)
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/7J1_2f7EEeiixgqCUDoEfA_fb136984a047bf5c2d95d403b03679e2_workaround.jpg?expiry=1545436800000&hmac=MpZyiX7ugVBWgjKUKGmRsIz3ic86kPAkaPiSDEvA2NQ)
