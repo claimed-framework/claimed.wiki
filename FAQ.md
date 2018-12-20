@@ -23,3 +23,6 @@ This error from the grader means that something is totally screwed up and teachi
 
 # Not able to see "Launch" Button in Cloudant Database
 The UI of IBM Cloud constantly *improves*. So please click on the blue link top/middle of the service details page
+
+# 'credentials_1' is not defined
+Please rename credentials_2 to credentials_1
