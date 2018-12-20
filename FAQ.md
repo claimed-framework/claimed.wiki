@@ -35,3 +35,7 @@ faster solution, create a new IBM account using another email id
 # reached monthly quota on Watson IoT Platform / MQTT broker reached
 
 After 200MB you need to wait for 1 month or create a new cloud account using a different email id
+
+#Service broker error: you can only have one instance of a lite plan per service
+
+if this is in watson studio there is always a new/existing tab and on the existing one just choose an existing instance...
