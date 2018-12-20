@@ -1,0 +1,3 @@
+# How do I share a GIST of my notebook
+
+In IBM Watson Studio (dataplatform.ibm.com) open the notebook causing trouble, then click on File->Download as->Notebook (.ipynb). Then open this file in a text editor. Open https://gist.github.com/ and past the contents into the text area. Finally assign a name ending with .ipynb and click on "create secret gist". Then share the link to the GIST in the forum
