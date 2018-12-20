@@ -17,3 +17,6 @@ On top of that be aware that this setting will just keep on spamming your databa
 I am trying to create an account on the IBM Cloud and when it sends out an email to confirm the account I don't get it. I assume my spam filter is filtering out. For those of you who have not deleted the confirmation email could you tell me the address it came from so I can enter that into the allowed list on the filter.
 
 => no-reply@cloud.ibm.com
+
+# Grader error_malformed feedback 
+This error from the grader means that something is totally screwed up and teaching stuff needs to look into this. This often happens of you have print / show statements in the notebook which confuses the grader. We are trying to channel all print statements to /dev/null but sometimes it doesn't work. The grader creates a JSON output but if it is interleaved with print statements coursera gets confused.
