@@ -39,3 +39,7 @@ After 200MB you need to wait for 1 month or create a new cloud account using a d
 #Service broker error: you can only have one instance of a lite plan per service
 
 if this is in watson studio there is always a new/existing tab and on the existing one just choose an existing instance...
+
+# I'm tired of creating new email ID's for creating secondary cloud accounts
+
+Use a free drop email provider like spamgourmet.com
