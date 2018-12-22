@@ -43,3 +43,9 @@ if this is in watson studio there is always a new/existing tab and on the existi
 # I'm tired of creating new email ID's for creating secondary cloud accounts
 
 Use a free drop email provider like spamgourmet.com
+
+# The peer review takes a long time, my subscription is about the expire
+
+On a regularly basis (e.g. every week or so) I'm assessing the last submissions which didn't get 3 reviews within the last 2 weeks. In case this takes to long for you (e.g. subscription expires) please ping us in the forum. Worst case please file a ticket with coursera afterwards and let us know the ticket number so we can support the case with coursera
+
+
