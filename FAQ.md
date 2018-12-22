@@ -48,4 +48,10 @@ Use a free drop email provider like spamgourmet.com
 
 On a regularly basis (e.g. every week or so) I'm assessing the last submissions which didn't get 3 reviews within the last 2 weeks. In case this takes to long for you (e.g. subscription expires) please ping us in the forum. Worst case please file a ticket with coursera afterwards and let us know the ticket number so we can support the case with coursera
 
+# Usage Limit Reached (of Watson Studio Runtime)
 
+Currently there are only two free runtime environments available. The external Spark 2.1 service and the non-spark 1 CPU/4 GB RAM runtime without Spark. The latter is ok for the AI course except week 4. For all other courses please stick with the Spark v2.1 runtimes because if you use the 1 CPU/4 GB RAM runtime with Spark 2.3 you will also exceed your free monthly capacity unit hours very fast. Using Spark 2.1 is explained in the https://github.com/IBM/coursera/wiki/Environment-Setup page:
+
+Setup Watson Studio with Spark 2.1 (not 2.3!)
+
+https://www.youtube.com/watch?v=SOFSNWj4kZE
