@@ -55,3 +55,8 @@ Currently there are only two free runtime environments available. The external S
 Setup Watson Studio with Spark 2.1 (not 2.3!)
 
 https://www.youtube.com/watch?v=SOFSNWj4kZE
+
+# washing table looks different
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/FXCFFvWjEeiaxBKyA9PBAg_7f90d296a11221cf1aa91345345672be_Screenshot_9.png?expiry=1545609600000&hmac=chc9zrMH4kQDOBHzG__tNmhkH_ylwpR0OL8dA-IcfkA)
+
+This means you have bypassed the "flatten schema" node in NodeRED ... just delete the database and start over again having the node connected correctly... 
