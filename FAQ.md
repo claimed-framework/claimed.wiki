@@ -70,3 +70,12 @@ the way to do it is using semi-supervised learning
 then on an alert a domain expert needs to verify if it was a true alert, if yes, rollback training to the weights on the checkpoint before the alert was triggered, otherwise just continue, next time likelihood of a false positive is less
 
 note: this system works only for stationary data
+
+# Can't get the IoT Phone App working
+
+Just use my credentials for now, this is an already pre-populated database
+> credentials_1 = {
+>   'password':"""4b5403df0d792637f53845b5b93c089d8fc7f225ba85306f0deeaa4518df1804""",
+>   'custom_url':'https://ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix:4b5403df0d792637f53845b5b93c089d8fc7f225ba85306f0deeaa4518df1804@ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix.cloudant.com',
+>   'username':'ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix'
+> }
