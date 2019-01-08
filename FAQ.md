@@ -60,3 +60,13 @@ https://www.youtube.com/watch?v=SOFSNWj4kZE
 ![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/FXCFFvWjEeiaxBKyA9PBAg_7f90d296a11221cf1aa91345345672be_Screenshot_9.png?expiry=1545609600000&hmac=chc9zrMH4kQDOBHzG__tNmhkH_ylwpR0OL8dA-IcfkA)
 
 This means you have bypassed the "flatten schema" node in NodeRED ... just delete the database and start over again having the node connected correctly... 
+
+# if there is anomaly in the data the reconstruction error will show that in that place something is wrong. But if the neural network sees it once and next time that shape/point appears, it will be treated as normal data. How can this thing can be overcome ?
+
+the way to do it is using semi-supervised learning
+
+1st, you need to add continuous check-pointing of your weights
+
+then on an alert a domain expert needs to verify if it was a true alert, if yes, rollback training to the weights on the checkpoint before the alert was triggered, otherwise just continue, next time likelihood of a false positive is less
+
+note: this system works only for stationary data
