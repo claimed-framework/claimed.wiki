@@ -79,3 +79,6 @@ Just use my credentials for now, this is an already pre-populated database
 >   'custom_url':'https://ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix:4b5403df0d792637f53845b5b93c089d8fc7f225ba85306f0deeaa4518df1804@ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix.cloudant.com',
 >   'username':'ab28a05d-e0f8-43a2-9930-cfa9e2737b8f-bluemix'
 > }
+
+# I've accidentally deleted the demo flow or the demo flow was not populated to NodeRED for Assignment 1
+Just use the following flow to submit: https://gist.github.com/romeokienzler/c180a3436728d67f14ba5e5274ac468b
