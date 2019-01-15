@@ -82,3 +82,6 @@ Just use my credentials for now, this is an already pre-populated database
 
 # I've accidentally deleted the demo flow or the demo flow was not populated to NodeRED for Assignment 1
 Just use the following flow to submit: https://gist.github.com/romeokienzler/c180a3436728d67f14ba5e5274ac468b
+
+# "JavaPackage object is not callable" when using Apache SystemML
+Please make sure you are using a python 2.7 notebook under Spark 2.1 (for now, we still need to migrate to Python 3.X and Spark 2.3). Please see https://github.com/IBM/coursera/wiki/Environment-Setup on how to add a Spark 2.1 service to your project
