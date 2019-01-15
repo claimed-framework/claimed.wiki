@@ -1,3 +1,13 @@
+# Submission Errors lessons learned from the "Scalable Data Science" course
+
+Thanks a ton Harry Goldman for your post
+https://www.coursera.org/learn/ds/discussions/all/threads/IVbnjBBnEemnswrJNEsCnA?sort=createdAtDesc
+
+* Don't cast to float. I read this somewhere and it didn't register at first. I had in my SQL code: float(1/COUNT(***)) get rid of it. make it: 1/COUNT(***)
+* There has been a lot of back and forth about the #AXX code. If you don't have a good ASCII editor, get one. I use Notepad++, have for years. After you download the .py file, open in your editor and make sure the code is: #axx (left justified, starting in column 1.) EVERY other combination I tried failed and triggered various unhelpful errors.
+* If you are using the SQL version of the code for the Kurtosis and Correlation functions, watch your indents. In the original notebook some of this code is indented and some is not. Highlight all lines of your function, press [SHIFT][TAB] as many times as you need to to move everything to the left (column 1) then [TAB] once to indent properly. Here again, bad indents on this code cause errors with no basis in reality.
+* In the Correlation function you may find you are returning an object instead of a value, or you may be returning the wrong kind of value. I wrapped the entire SQL calculation in a ROUND function to 4 decimals and this solved the problem. So it looks like: return round(spark.sql(""" .... ,4)
+
 # How do I share a GIST of my notebook
 
 In IBM Watson Studio (dataplatform.ibm.com) open the notebook causing trouble, then click on File->Download as->Notebook (.ipynb). Then open this file in a text editor. Open https://gist.github.com/ and past the contents into the text area. Finally assign a name ending with .ipynb and click on "create secret gist". Then share the link to the GIST in the forum
