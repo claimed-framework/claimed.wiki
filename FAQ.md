@@ -95,3 +95,14 @@ Just use the following flow to submit: https://gist.github.com/romeokienzler/c18
 
 # "JavaPackage object is not callable" when using Apache SystemML
 Please make sure you are using a python 2.7 notebook under Spark 2.1 (for now, we still need to migrate to Python 3.X and Spark 2.3). Please see https://github.com/IBM/coursera/wiki/Environment-Setup on how to add a Spark 2.1 service to your project
+
+# syntax error
+
+`result_array_ts = result_rdd.map(lambda (ts,voltage): ts).collect()`
+SyntaxError: invalid syntax 
+
+Please use either python 2.7 or change the syntax to:
+
+`result_array_ts = result_rdd.map(lambda ts_voltage: ts_voltage[0]).collect()`
+
+`result_array_voltage = result_rdd.map(lambda ts_voltage: ts_voltage[1]).collect()`
