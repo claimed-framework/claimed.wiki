@@ -106,3 +106,6 @@ Please use either python 2.7 or change the syntax to:
 `result_array_ts = result_rdd.map(lambda ts_voltage: ts_voltage[0]).collect()`
 
 `result_array_voltage = result_rdd.map(lambda ts_voltage: ts_voltage[1]).collect()`
+
+# /bin/sh: 1: zip: not found
+You need to run in a Spark 2.1 notebook, not 2.3, please check the setup video for 2.1 https://github.com/IBM/coursera/wiki/Environment-Setup
