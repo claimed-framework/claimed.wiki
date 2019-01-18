@@ -127,4 +127,4 @@ You need to run in a Spark 2.1 notebook, not 2.3, please check the setup video f
 # How can I change the region from UK/London to US South/Dallas?
 It is not officially supported in a free account but Jean-Thierry BONTINCK found out the following solution:
 
-__But I've found a way to solve that. First I've deleted all the resources created so far. Then I went into Account, Organization Cloud Foundry, click in the only item, then add a new space located in US South and delete the old one (that was in UK). It needs some time to refresh (a couple of hours) and after that, I was able to re-create a new Watson Studio Lite, then a new project and add some Spark resource without issue. 
+_But I've found a way to solve that. First I've deleted all the resources created so far. Then I went into Account, Organization Cloud Foundry, click in the only item, then add a new space located in US South and delete the old one (that was in UK). It needs some time to refresh (a couple of hours) and after that, I was able to re-create a new Watson Studio Lite, then a new project and add some Spark resource without issue._
