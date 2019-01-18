@@ -1,3 +1,17 @@
+# Why is the setup of the learning environment so complicated?
+
+Using a complex cloud environment is complicated. Initially, we thought that learners this way get a real feeling how Data Science projects in the Cloud look like. But we've received quite a few complaints, therefore we are currently working on facilitating the setup and preparing all necessary data sets upfront. For the "Fundamentals of Scalable Data Science" we have a prototype notebook available which points to the new data source. Feel free to grab the credentials, but note that the complete notebook only runs on Spark 2.3
+
+https://github.com/IBM/coursera/blob/master/coursera_ds/assignment2.1_spark2.3_python3.5.ipynb
+
+# Why haven't you migrated to Spark 2.3 yet?
+
+We've actually started, the first assignment is already ported:
+https://github.com/IBM/coursera/blob/master/coursera_ds/assignment2.1_spark2.3_python3.5.ipynb
+
+Our main issue is that the Spark 2.3 environment consumes 1.5 capacity unit hours which you only have 50 free per month. We are currently working with IBM to fix this for the coursera courses
+
+
 # Submission Errors lessons learned from the "Scalable Data Science" course
 
 Thanks a ton Harry Goldman for your post
