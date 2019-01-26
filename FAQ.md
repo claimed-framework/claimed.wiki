@@ -128,3 +128,7 @@ You need to run in a Spark 2.1 notebook, not 2.3, please check the setup video f
 It is not officially supported in a free account but Jean-Thierry BONTINCK found out the following solution:
 
 _But I've found a way to solve that. First I've deleted all the resources created so far. Then I went into Account, Organization Cloud Foundry, click in the only item, then add a new space located in US South and delete the old one (that was in UK). It needs some time to refresh (a couple of hours) and after that, I was able to re-create a new Watson Studio Lite, then a new project and add some Spark resource without issue._
+
+#I am just starting it today. But it says I have to submit the first week assignment in 1 min. When does then next schedule start?
+
+You can join and switch sessions and taking you credit over the sessions so no need to worry
