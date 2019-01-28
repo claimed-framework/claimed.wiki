@@ -136,3 +136,15 @@ You can join and switch sessions and taking you credit over the sessions so no n
 # I have imported spark as a service into my project but I am still getting the Sparksession is not defined error. Any help is appreciated. 
 
 you need to select the spark service runtime when creating or importing a notebook
+
+# washing database not found
+
+two possibilities
+
+1) you've connected the "limit to max 5000 entries" and the "washing" node too late after deployment, therefore no more date is sent after the "limit to max 5000 entries" node => just restart the application in the IBM Cloud dashboard, this will reset the counter
+
+2) you have a rarely but known issue in the configuration => double click on the "washing" node and change the database name to washing2, then close and click on deploy. After that change it back to washing and again, click on deploy (make sure you haven't exceeded your 5000 entries in the meanwhile, otherwise just restart the application
+
+We'll remove data creating steps from all the courses in the near future, so sorry for the inconvenience, in the near future you only need to work within Watson Studio only...
+
+
