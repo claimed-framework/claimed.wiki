@@ -137,7 +137,7 @@ You can join and switch sessions and taking you credit over the sessions so no n
 
 you need to select the spark service runtime when creating or importing a notebook
 
-# washing database not found
+# washing database not found
 
 two possibilities
 
