@@ -132,3 +132,7 @@ _But I've found a way to solve that. First I've deleted all the resources create
 #I am just starting it today. But it says I have to submit the first week assignment in 1 min. When does then next schedule start?
 
 You can join and switch sessions and taking you credit over the sessions so no need to worry
+
+# I have imported spark as a service into my project but I am still getting the Sparksession is not defined error. Any help is appreciated. 
+
+you need to select the spark service runtime when creating or importing a notebook
