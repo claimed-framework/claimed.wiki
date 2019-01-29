@@ -97,6 +97,9 @@ note: this system works only for stationary data
 
 # Can't get the IoT Phone App working
 
+We are going to remove the test data generation part from the course soon, so please just use the following credentials in all jupyter notebooks to access my dataset for now
+
+sorry for the inconvenience....updating the course is work in progress, will be finished in 2-3 weeks...
 Just use my credentials for now, this is an already pre-populated database
 > credentials_1 = {
 >   'password':"""4b5403df0d792637f53845b5b93c089d8fc7f225ba85306f0deeaa4518df1804""",
