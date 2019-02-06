@@ -37,9 +37,3 @@ https://www.youtube.com/watch?v=laxA-77uFak
 6. How to access ApacheCouchDB (Cloudant) from ApacheSpark (using IBM Watson Studio) <== DEPRECATED - generating data will be removed from all courses very soon - stay tuned...
 
 https://www.youtube.com/watch?v=dCawUGv7qgs
-
-# for course "Applied AI using DeepLearning"
-
-7. From NodeRED (Lorenz Attractor Model) test data creator via MQTT to Keras <== DEPRECATED - generating data will be removed from all courses very soon - stay tuned...
-
-https://www.youtube.com/watch?v=lDK9GKjZpHM
