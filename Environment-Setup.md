@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=ML1NSkW4WSM
 https://www.youtube.com/watch?v=SOFSNWj4kZE
 
 
-### Everything below is DEPRECATED - within the next 2-3 week we'll remove all parts which require you to create test data - stay tuned and relax :)
+### Everything below is DEPRECATED - within the next 2-3 weesk we'll remove all parts which require you to create test data - stay tuned and relax :)
 
 
 # for course "Advanced Machine Learning and Signal Processing" <== DEPRECATED - generating data will be removed from all courses very soon - stay tuned...
