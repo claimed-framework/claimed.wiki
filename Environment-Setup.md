@@ -4,11 +4,11 @@
 
 Please use the following URL to register for the account: http://nopanic.ai/coursera
 
-https://www.youtube.com/watch?v=ML1NSkW4WSM
+https://youtu.be/JSnrsXSTE9U
 
 2. Setup Watson Studio with Spark 2.1 (not 2.3!)
 
-https://www.youtube.com/watch?v=SOFSNWj4kZE
+https://youtu.be/JSnrsXSTE9U?t=135
 
 
 ### Everything below is DEPRECATED and was removed due to a simplification process
