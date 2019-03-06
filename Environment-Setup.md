@@ -6,9 +6,7 @@ Please use the following URL to register for the account: http://nopanic.ai/cour
 
 https://youtu.be/JSnrsXSTE9U
 
-2. Setup Watson Studio with Spark 2.1 (not 2.3!)
+2. Setup Watson Studio with Spark 2.1 and/or 2.3
 
 https://youtu.be/JSnrsXSTE9U?t=135
 
-
-### Everything below is DEPRECATED and was removed due to a simplification process
