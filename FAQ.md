@@ -94,6 +94,12 @@ You can join and switch sessions and taking you credit over the sessions so no n
 
 you need to select the spark service runtime when creating or importing a notebook
 
+# Something went wrong, please have a look at the reponse of the grader
+-------------------------
+{"errorCode":"assignmentSlugMismatch","message":"Token is for a different assignment.","details":{"learnerMessage":"You used a token for \"Anomaly Detection\" in \"Applied AI with DeepLearning\". Please use a token for the assignment you are submitting."}}
+
+I guess you have confused token and secret - please only change the secret with the token you've obtained from the course website and restore the rest to the previous values
+
 
 
 
