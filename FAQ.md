@@ -33,7 +33,7 @@ I am trying to create an account on the IBM Cloud and when it sends out an email
 => no-reply@cloud.ibm.com
 
 # Grader error_malformed feedback 
-This error from the grader means that something is totally screwed up and teaching stuff needs to look into this. This often happens of you have print / show statements in the notebook which confuses the grader. We are trying to channel all print statements to /dev/null but sometimes it doesn't work. The grader creates a JSON output but if it is interleaved with print statements coursera gets confused. Also sometimes the templates gets screwed up. The grader searches for a string "axx" but if it is commented out the wrong way it gets confused, please stick to the original template or re-import and migrate your code to the untouched template.
+Please first make sure that you've actually submitted a python file and not a jupyter notebook (only applied to the Fundamentals of Scalable Data Science course). Otherwise, this error from the grader means that something is totally screwed up and teaching stuff needs to look into this. This often happens of you have print / show statements in the notebook which confuses the grader. We are trying to channel all print statements to /dev/null but sometimes it doesn't work. The grader creates a JSON output but if it is interleaved with print statements coursera gets confused. Also sometimes the templates gets screwed up. The grader searches for a string "axx" but if it is commented out the wrong way it gets confused, please stick to the original template or re-import and migrate your code to the untouched template.
 
 
 # Is it possible to change the Country/Region, in a already existing account?
