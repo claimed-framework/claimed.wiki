@@ -2,13 +2,13 @@
 
 Using a complex cloud environment is complicated. Initially, we thought that learners this way get a real feeling how Data Science projects in the Cloud look like. But we've received quite a few complaints, therefore we have removed all requirements for generating data and provide all notebooks to point to a data source with pre-poulated data
 
-# Shall I use Spark 2.1 or 2.3
+# Shall I use Spark 2.1 or 2.3?
 
-We've actually nearly finished migrating all notebooks to Spark 2.3
+We've actually finished migrating all notebooks to Spark 2.3, so please use Spark 2.3
 
 Our main issue is that the Spark 2.3 environment consumes 1.5 capacity unit hours which you only have 50 free per month. We are currently working with IBM to fix this for the coursera courses
 
-Please refer to this video for getting a detailed explanation on environment setup
+Please refer to this video for getting a detailed explanation on environment setup where we explain how to bring down the consumption to 1 capacity unit hour.
 https://github.com/IBM/coursera/wiki/Environment-Setup
 
 
