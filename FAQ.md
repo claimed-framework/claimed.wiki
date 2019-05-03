@@ -42,9 +42,6 @@ it's complicated in a free tier, it's possible through support but takes long
 faster solution, create a new IBM account using another email id
 
 
-#Service broker error: you can only have one instance of a lite plan per service
-
-if this is in watson studio there is always a new/existing tab and on the existing one just choose an existing instance...
 
 # I'm tired of creating new email ID's for creating secondary cloud accounts
 
@@ -56,7 +53,7 @@ On a regularly basis (e.g. every week or so) I'm assessing the last submissions 
 
 # Usage Limit Reached (of Watson Studio Runtime)
 
-Currently there are only two free runtime environments available. The external Spark 2.1 service and the non-spark 1 CPU/4 GB RAM runtime without Spark. The latter is ok for the AI course except week 4. For all other courses please stick with the Spark v2.1 runtimes because if you use the 1 CPU/4 GB RAM runtime with Spark 2.3 you will also exceed your free monthly capacity unit hours very fast. Using Spark 2.1 is explained in the https://github.com/IBM/coursera/wiki/Environment-Setup page
+Currently there is only one free runtime environments available. The non-spark 1 CPU/4 GB RAM runtime without Spark. The latter is ok for the AI course except week 4. For all other courses please stick with Spark 2.3 and reconfigure the environment to use only one worker as explained here https://github.com/IBM/coursera/wiki/Environment-Setup page
 
 
 # if there is anomaly in the data the reconstruction error will show that in that place something is wrong. But if the neural network sees it once and next time that shape/point appears, it will be treated as normal data. How can this thing can be overcome ?
@@ -70,7 +67,7 @@ then on an alert a domain expert needs to verify if it was a true alert, if yes,
 note: this system works only for stationary data
 
 
-# syntax error
+# syntax error, lambda notation python 2.7 vs 3.x
 
 `result_array_ts = result_rdd.map(lambda (ts,voltage): ts).collect()`
 SyntaxError: invalid syntax 
