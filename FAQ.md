@@ -97,6 +97,10 @@ you need to select the spark service runtime when creating or importing a notebo
 
 I guess you have confused token and secret - please only change the secret with the token you've obtained from the course website and restore the rest to the previous values
 
+# No module named ibmos2spark
+
+The grader looks for a string `#axx` in the notebook, this sometimes gets re-written to something like `# #axx`; please make sure you don't change it and leave this line exactly as it was...
+
 
 
 
