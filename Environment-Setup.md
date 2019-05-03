@@ -1,12 +1,29 @@
 # for all courses
 
-1. IBM Cloud Account Setup in US South -> ALWAYS CHOOSE UNITED STATES
+(Note, it's all the same video, just provided jump-in links :)
+
+1. IBM Cloud Account Setup
 
 Please use the following URL to register for the account: http://nopanic.ai/coursera
 
-https://youtu.be/JSnrsXSTE9U
+https://www.youtube.com/watch?v=X2cgKWTQoaA
 
-2. Setup Watson Studio with Spark 2.3, please DON'T use Spark 2.1 anymore
+2. Create a Project in Watson Studio
 
-https://youtu.be/JSnrsXSTE9U?t=432
+https://youtu.be/X2cgKWTQoaA?t=188
 
+3. Create an python 3.5 (anaconda) run-time in the 1 CPU/4 GB RAM free tier
+
+https://youtu.be/X2cgKWTQoaA?t=317
+
+4. IMPORTANT: Always stop the kernels after you've finished your work in all non-free runtimes, otherwise you'll use up your 50 free monthly capacity units very fast
+
+https://youtu.be/X2cgKWTQoaA?t=419
+
+5. Create a Spark Environment with only one Worker to save capacity untits
+
+https://youtu.be/X2cgKWTQoaA?t=428
+
+6. Import a notebook from the course's github repo: https://github.com/IBM/coursera
+
+https://youtu.be/X2cgKWTQoaA?t=483
