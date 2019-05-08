@@ -4,7 +4,7 @@
 
 1. IBM Cloud Account Setup
 
-Please use the following URL to register for the account: http://nopanic.ai/coursera
+Please use the following URL to register for the account:  http://ibm.biz/coursera
 
 https://www.youtube.com/watch?v=X2cgKWTQoaA
 
