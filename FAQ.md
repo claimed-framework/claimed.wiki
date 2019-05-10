@@ -67,7 +67,7 @@ then on an alert a domain expert needs to verify if it was a true alert, if yes,
 note: this system works only for stationary data
 
 
-# syntax error, lambda notation python 2.7 vs 3.x
+# syntax error, lambda notation python 2.7 vs 3.x
 
 `result_array_ts = result_rdd.map(lambda (ts,voltage): ts).collect()`
 SyntaxError: invalid syntax 
