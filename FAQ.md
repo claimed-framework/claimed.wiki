@@ -101,6 +101,9 @@ I guess you have confused token and secret - please only change the secret with 
 
 The grader looks for a string `#axx` in the notebook, this sometimes gets re-written to something like `# #axx`; please make sure you don't change it and leave this line exactly as it was...
 
+# Kernel Error while starting a notebook
+If you see any runtime getting created under environments tab, just delete it, then re-try (e.g. refresh the page)
+
 
 
 
