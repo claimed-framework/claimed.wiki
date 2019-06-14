@@ -120,4 +120,6 @@ find the 3 vertical dots on the left hand side and open the menue by clicking on
 
 select stop kernel (hint: sometimes you need to wait for 2-3 seconds until the option appears)
 
+# I'm not able to find the add notebook option in add to project "thing" (button)
 
+Maybe you are missing the Watson Studio service, to add/verify click on your avatar top right=>Profile and Settings=>Apps=>Make sure the "Watson Studio Lite Plan" is added or add it
