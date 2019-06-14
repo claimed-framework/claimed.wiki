@@ -110,5 +110,14 @@ In case you are encountering this issue within a Watson Studio Notebook or outsi
 If you see any runtime getting created under environments tab, just delete it, then re-try (e.g. refresh the page)
 
 
+# how do i stop the kernel, and how to make sure it is not running?
+
+got to the assets tab of your project (closing the notebook first)
+
+in the notebooks table find your notebook
+
+find the 3 vertical dots on the left hand side and open the menue by clicking on it
+
+select stop kernel (hint: sometimes you need to wait for 2-3 seconds until the option appears)
 
 
