@@ -126,3 +126,6 @@ Maybe you are missing the Watson Studio service, to add/verify click on your ava
 
 # 'JavaPackage' object is not callable
 If you see this error in a SystemML notebook, please make sure that you've restarted your kernel and you execute the code snipped to verify that you are on SystemML v2
+
+# I have a problem with the user interface from Coursera, e.g. buttons not working etc..
+Please try different browsers or computers, private browser windows or clear cache, if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact
