@@ -10,6 +10,8 @@ https://www.youtube.com/watch?v=X2cgKWTQoaA
 
 2. Create a Project in Watson Studio
 
+Please use the following URL: https://dataplatform.cloud.ibm.com/
+
 https://youtu.be/X2cgKWTQoaA?t=188
 
 3. Create an python 3.5 (anaconda) run-time in the 1 CPU/4 GB RAM free tier
