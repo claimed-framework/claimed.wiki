@@ -129,3 +129,6 @@ If you see this error in a SystemML notebook, please make sure that you've resta
 
 # I have a problem with the user interface from Coursera, e.g. buttons not working etc..
 Please try different browsers or computers, private browser windows or clear cache, if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact
+
+# Usage limit reached
+The 1 vCPU core / 4 GB main memory run-time is free forever, so you can use it as much and long as you want. All other run-times consume capacity unit hours (CUH) of which you have 50 for free each month. For using Apache Spark, please follow Video 5 on the [Environment Setup](https://github.com/IBM/coursera/wiki/Environment-Setup) page so that it only consumes one capacity unit per hour. If you've used up all CUH, you need to either upgrade your account, wait or open a new account using a different email ID here https://ibm.biz/coursera
