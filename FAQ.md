@@ -15,7 +15,18 @@ https://github.com/IBM/coursera/wiki/Environment-Setup
 
 # How do I share a GIST of my notebook
 
-First of all, you don't need to share a GIST, you can also use the built-in share functionality in Watson Studio. Just make sure you got to File->Save Version first. Then click in the share icon and select the "All content, including code" checkbox. Then share the link displayed, but please be aware that always the latest saved version of the notebook is shared, so in case you want to share changes please save a new version. Alternatively, you can share a GIST. In IBM Watson Studio (dataplatform.cloud.ibm.com) open the notebook causing trouble, then click on File->Download as->Notebook (.ipynb). Then open this file in a text editor. Open https://gist.github.com/ and paste the contents into the text area. Finally assign a name ending with .ipynb and click on "create secret gist". Then share the link to the GIST in the forum
+First of all, you don't need to share a GIST, you can also use the built-in share functionality in Watson Studio. - Just make sure you got to File->Save Version first. 
+- Then click in the share icon and select the "All content, including code" checkbox. 
+- Then share the link displayed, but please be aware that always the latest saved version of the notebook is shared, so in case you want to share changes please save a new version. 
+
+Alternatively, you can share a GIST. 
+
+- In IBM Watson Studio (dataplatform.cloud.ibm.com) open the notebook causing trouble
+- Then click on File->Download as->Notebook (.ipynb)
+- Then open this file in a text editor. Open https://gist.github.com/
+- Paste the contents into the text area
+- Finally assign a name ending with .ipynb and click on "create secret gist".
+- Then share the link to the GIST in the forum
 
 
 # Account activation email ends up in spam filter
