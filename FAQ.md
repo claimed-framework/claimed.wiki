@@ -109,7 +109,8 @@ The 1 vCPU core / 4 GB main memory run-time is free forever, so you can use it a
 # invalid Email Or Token
 Please make sure you only change email and token variables and not the key variable. Please make sure you obtain the token from the coursera's grader page
 
-# Something went wrong, please have a look at the reponse of the grader
+# Something went wrong, please have a look at the reponse of the grader
+
 {"errorCode":"assignmentSlugMismatch","message":"Token is for a different assignment.","details":{"learnerMessage":"You used a token for \"Week 1 Programming Assignment 2\" in \"Fundamentals of Scalable Data Science\". Please use a token for the assignment you are submitting."}} "
 
 Please make sure you've obtained the submission token from the correct coursrea programming assignment page
