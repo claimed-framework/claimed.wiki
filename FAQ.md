@@ -119,3 +119,7 @@ Please make sure you only change email and token variables and not the key varia
 {"errorCode":"assignmentSlugMismatch","message":"Token is for a different assignment.","details":{"learnerMessage":"You used a token for \"Week 1 Programming Assignment 2\" in \"Fundamentals of Scalable Data Science\". Please use a token for the assignment you are submitting."}} "
 
 Please make sure you've obtained the submission token from the correct coursrea programming assignment page
+
+# how do I post assignments to the grader?
+I've created a video for you explaining this :)
+https://www.youtube.com/watch?v=GcDo0Rwe06U
