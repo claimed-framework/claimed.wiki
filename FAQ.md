@@ -78,9 +78,10 @@ Please use either python 2.7 or change the syntax to:
 
 You can join and switch sessions and taking you credit over the sessions so no need to worry
 
-# Sparksession is not defined 
+# NameError: name 'spark' is not defined
 
-you need to select the spark service runtime when creating or importing a notebook
+please make sure you are running in an Apache Spark notebook
+Please have a look on video 5 and 6 here https://github.com/IBM/coursera/wiki/Environment-Setup
 
 # Something went wrong, please have a look at the reponse of the grader
 -------------------------
