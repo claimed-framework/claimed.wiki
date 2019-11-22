@@ -47,7 +47,7 @@ On a regularly basis (e.g. every week or so) I'm assessing the last submissions 
 Currently there is only one free runtime environments available. The non-spark 1 CPU/4 GB RAM runtime without Spark. The latter is ok for the AI course except week 4. For all other courses please stick with Spark 2.3 and reconfigure the environment to use only one worker as explained here https://github.com/IBM/coursera/wiki/Environment-Setup page Video 5 and 6.
 
 Good news:
-We have an experimental way of setting up an Apache Spark notebook in standalone local mode in case you can't continue with the cluster version IBM provides (just add the following block on top of your notebook):
+We have an experimental way of setting up an Apache Spark notebook in standalone local mode or the non-spark 1 CPU/4 GB RAM runtime without Spark in case you can't continue with the cluster version IBM provides (just add the following block on top of your notebook):
 https://youtu.be/jWC1EbVtF3E
 https://dataplatform.cloud.ibm.com/analytics/notebooks/v2/745668f3-4e31-46ea-b05f-86cae660fa4f?projectid=8a26804f-badc-4712-b5b6-10e02957b9a5&context=wdp
 
