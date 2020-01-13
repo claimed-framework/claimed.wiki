@@ -124,3 +124,9 @@ Please make sure you've obtained the submission token from the correct coursrea 
 # how do I post assignments to the grader?
 I've created a video for you explaining this :)
 https://www.youtube.com/watch?v=GcDo0Rwe06U
+
+# I don't have option for adding a notebook in IBM Watson Studio
+1. Please click on the circle icon top right corner
+1. Click on "Profile and Settings"
+1. Click on the "Apps" tab
+1. Please verify that you have a (free, never expiring) Watson Studio subscription (by choosing the "Lite" plan)
