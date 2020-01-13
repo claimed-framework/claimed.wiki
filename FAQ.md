@@ -126,6 +126,7 @@ I've created a video for you explaining this :)
 https://www.youtube.com/watch?v=GcDo0Rwe06U
 
 # I don't have option for adding a notebook in IBM Watson Studio
+1. open dataplatform.cloud.ibm.com
 1. Please click on the circle icon top right corner
 1. Click on "Profile and Settings"
 1. Click on the "Apps" tab
