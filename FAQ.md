@@ -104,7 +104,19 @@ select stop kernel (hint: sometimes you need to wait for 2-3 seconds until the o
 
 
 # 'JavaPackage' object is not callable
-If you see this error in a SystemML notebook, please make sure that you've restarted your kernel and you execute the code snipped to verify that you are on the correct version
+Systemml is not install edproperly, please follow the instructions, especially video 5 and 6
+
+https://github.com/IBM/coursera/wiki/Environment-Setup
+
+make sure you are in a spark notebook, e.g. by executing :
+
+spark.__version__
+
+this should give you back 2.3.0 or so
+
+then please also have a look at the top of the notebook - you need to upgrade systemml and also restart the kernel then
+
+I've provided checking code to make sure you are on the correct version
 
 # I have a problem with the user interface from Coursera, e.g. buttons not working etc..
 Please try different browsers or computers, private browser windows or clear cache, if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact
