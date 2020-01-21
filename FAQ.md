@@ -110,7 +110,7 @@ https://github.com/IBM/coursera/wiki/Environment-Setup
 
 make sure you are in a spark notebook, e.g. by executing :
 
-spark.__version__
+`spark.__version__`
 
 this should give you back 2.3.0 or so
 
