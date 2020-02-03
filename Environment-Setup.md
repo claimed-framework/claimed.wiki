@@ -33,3 +33,7 @@ https://youtu.be/X2cgKWTQoaA?t=483
 7. In case you want to install Apache Spark 2.4.4 into an ordinary Anaconda Runtime (Default Python 3.6 Free) or any type of notebook environment outside Watson Studio:
 
 https://www.youtube.com/watch?v=jWC1EbVtF3E
+
+8. How to submit your work to the Coursera grader
+
+https://www.youtube.com/watch?v=GcDo0Rwe06U
