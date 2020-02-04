@@ -143,3 +143,6 @@ https://www.youtube.com/watch?v=GcDo0Rwe06U
 1. Click on "Profile and Settings"
 1. Click on the "Apps" tab
 1. Please verify that you have a (free, never expiring) Watson Studio subscription (by choosing the "Lite" plan)
+
+# Failed to Start the Kernel
+you have to hover over the "not trusted field" and select "trust" in order to successfully run the notebook
