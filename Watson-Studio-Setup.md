@@ -64,6 +64,13 @@ Congratulations, this concludes the first part of the tutorial. Please take a mo
 
 ![](https://github.com/IBM/coursera/raw/master/images/runtimerampup.png)
 
+6. Now you're ready to code!
+
+![](https://github.com/IBM/coursera/raw/master/images/testnotebook.png)
+
+This concludes this tutorial. 
+
+
 
 
 
