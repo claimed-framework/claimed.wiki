@@ -10,3 +10,18 @@ In case you are getting an error like below, please try with an different email 
 
 ![](https://github.com/IBM/coursera/raw/master/images/login.png)
 
+3. Now please click on "Create a project"
+
+![](https://github.com/IBM/coursera/raw/master/images/createproject.png)
+
+4. Now please click on "Create an empty project"
+
+![](https://github.com/IBM/coursera/raw/master/images/createemptyproject1.png)
+
+5. Under "name", please type "default", then please click on "Add" under "Define Storage"
+
+![](https://github.com/IBM/coursera/raw/master/images/createemptyproject2.png)
+
+6. 
+
+
