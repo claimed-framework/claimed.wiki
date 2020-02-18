@@ -1,4 +1,4 @@
-# for all courses
+Alternatively, we've created step 1 and 2 as [text tutorial](https://github.com/IBM/coursera/wiki/Watson-Studio-Setup)
 
 (Note, it's all the same video, just provided jump-in links :)
 
@@ -38,4 +38,4 @@ https://www.youtube.com/watch?v=jWC1EbVtF3E
 
 https://www.youtube.com/watch?v=GcDo0Rwe06U
 
-Alternatively, we've created step 1 and 2 as [text tutorial](https://github.com/IBM/coursera/wiki/Watson-Studio-Setup)
+
