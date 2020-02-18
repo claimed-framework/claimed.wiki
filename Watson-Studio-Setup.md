@@ -6,5 +6,7 @@ This tutorial walks you through setting up an account on the IBM Cloud and a pro
 In case you are getting an error like below, please try with an different email address before you contact support. E.g. a non - gmail address..
 ![](https://github.com/IBM/coursera/raw/master/images/regfailure.png)
 
-1. Once you've completed registration and confirmed your email address, please open [dataplatform.cloud.ibm.com](dataplatform.cloud.ibm.com) and click on "Log In"
+2. Once you've completed registration and confirmed your email address, please open [dataplatform.cloud.ibm.com](dataplatform.cloud.ibm.com) and click on "Log In"
+
+![](https://github.com/IBM/coursera/raw/master/images/login.png)
 
