@@ -20,8 +20,53 @@ In case you are getting an error like below, please try with an different email 
 
 5. Under "name", please type "default", then please click on "Add" under "Define Storage"
 
-![](https://github.com/IBM/coursera/raw/master/images/createemptyproject2.png)
+![](https://github.com/IBM/coursera/raw/master/images/addcos1.png)
 
-6. 
+6. Once you see the screen below, please scroll down
+
+![](https://github.com/IBM/coursera/raw/master/images/addcos2.png)
+
+7. Please make sure the "Lite" plan is selected, then please click on "Create"
+
+![](https://github.com/IBM/coursera/raw/master/images/addcos3.png)
+
+8. Please click on "Confirm"
+
+![](https://github.com/IBM/coursera/raw/master/images/addcos3.png)
+
+9. Please click on "Refresh"
+
+![](https://github.com/IBM/coursera/raw/master/images/addcos5refresh.png)
+
+10. Please click on "Create" to finalize project creation
+
+![](https://github.com/IBM/coursera/raw/master/images/fincreateproject.png)
+
+Congratulations, this concludes the first part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
+
+1. Please click on "Add to project"
+
+![](https://github.com/IBM/coursera/raw/master/images/addtoproject.png)
+
+2. Here you can select an abundance of tools, but let's go for jupyter notebooks first. Please click on "Notebook"
+
+![](https://github.com/IBM/coursera/raw/master/images/addtoprojectnotebook.png)
+
+3. In order to not use up your monthly free compute credits just select the "Default Python 3.6 Free" runtime
+
+![](https://github.com/IBM/coursera/raw/master/images/selectfreeruntime.png)
+
+4. Please click on "Create notebook"
+
+![](https://github.com/IBM/coursera/raw/master/images/createnotebook.png)
+
+5. Just wait until the notebook appears. In case you are interested. The jupyter enterprise gateway has requested resources on the Kubernetes cluster IBM hosts for serving the jupyter kernel backing your notebook
+
+![](https://github.com/IBM/coursera/raw/master/images/runtimerampup.png)
+
+
+
+
+
 
 
