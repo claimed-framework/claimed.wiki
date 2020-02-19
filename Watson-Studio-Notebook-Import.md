@@ -12,7 +12,7 @@ Once you are [logged in](https://dataplatform.cloud.ibm.com) to Watson Studio, p
 
 ![](https://github.com/IBM/coursera/raw/master/images/selectfreeruntime.png)
 
-4. Please click on the "From URL" tab. Fill in a name under "Name" and paste an URL into the text field under "Notebook URL"
+4. Please click on the "From URL" tab. Fill in a name under "Name" and paste an URL into the text field under "Notebook URL" (HINT: Please have a look at the bottom of this tutorial to learn how to correctly create a URL to a notebook stored in GitHub)
 
 ![](https://github.com/IBM/coursera/raw/master/images/createnotebookfromurl.png)
 
@@ -23,8 +23,23 @@ Once you are [logged in](https://dataplatform.cloud.ibm.com) to Watson Studio, p
 ![](https://github.com/IBM/coursera/raw/master/images/importednotebook.png)
 
 
+This concludes the first part of this tutorial. In case you are not sure on how to correctly create a URL to a notebook stored in GitHub, please follow these steps:
+
+1. So let's assume you've found a notebook of interest in any GitHub account
+
+![](https://github.com/IBM/coursera/raw/master/images/github1.png)
+
+2. Just click on that notebook link to open and display it
+
+![](https://github.com/IBM/coursera/raw/master/images/github2.png)
+
+3. Click on the "Raw" button to see the notebook as raw JSON data and copy the URL now appearing in the browser. This is the URL you should use for importing the notebook into Watson Studio
+
+![](https://github.com/IBM/coursera/raw/master/images/github3.png)
 
 This concludes this tutorial. 
+
+
 
 
 
