@@ -1,5 +1,11 @@
-Alternatively, we've created step 1 and 2 as [text tutorial](https://github.com/IBM/coursera/wiki/Watson-Studio-Setup)
+# IMPORTANT !!!!!!!!! Please create a Spark 2.3 environment for now since the code provided is not yet properly running in Spark 2.4  IMPORTANT !!!!!!!!! 
 
+
+The following explains how to setup the environment for graded assignments and exercises in Coursera. Since things are changing fast we decided to keep this content up to date for all IBM Coursera courses outside Coursera.
+
+We got the feedback that some folks prefere it in written form, therefore we've started to provide it. Step 1 and 2 are ready as [text tutorial](https://github.com/IBM/coursera/wiki/Watson-Studio-Setup)
+
+The rest is still available as video only.
 (Note, it's all the same video, just provided jump-in links :)
 
 1. IBM Cloud Account Setup
@@ -22,7 +28,7 @@ https://youtu.be/X2cgKWTQoaA?t=317
 
 https://youtu.be/X2cgKWTQoaA?t=419
 
-5. Create a Spark Environment with only one Worker to save capacity untits
+5. Create a Spark Environment with only one Worker to save capacity units
 
 https://youtu.be/X2cgKWTQoaA?t=428
 
@@ -37,5 +43,7 @@ https://www.youtube.com/watch?v=jWC1EbVtF3E
 8. How to submit your work to the Coursera grader
 
 https://www.youtube.com/watch?v=GcDo0Rwe06U
+
+# IMPORTANT !!!!!!!!! Please create a Spark 2.3 environment for now since the code provided is not yet properly running in Spark 2.4  IMPORTANT !!!!!!!!! 
 
 
