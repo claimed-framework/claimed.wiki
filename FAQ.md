@@ -146,3 +146,10 @@ https://www.youtube.com/watch?v=GcDo0Rwe06U
 
 # Failed to Start the Kernel
 you have to hover over the "not trusted field" and select "trust" in order to successfully run the notebook
+
+# I already have an existing IBM Cloud account, do I need to create a new one?
+please go ahead and use the existing one, one thing, IBM changed from a trial model to a freemium model, this means, your account now doesn't expire anymore, if this is the case with your old one, please go ahead and use the old one, in case your old account expire(s)(d), just create a new one using a different email id =>
+
+http://ibm.biz/coursera
+
+If you use the link above, it counts towards Coursera and helps to support our courses :)
