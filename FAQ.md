@@ -156,3 +156,7 @@ If you use the link above, it counts towards Coursera and helps to support our c
 
 # Why are we still teaching DeepLearning4J and SystemML in this course?
 By the time we've created the course the deep learning framework landscape was much more hybrid. Nowadays mainly TensorFlow/Keras and PyTorch are used. Therefore, we are removing DeepLearning4J and SystemML in the next version of this course. This means scaline DeepLearning on Apache Spark is getting a bit harder. We've had some fun with Elephas, so you can have a look. It runs Keras on Spark: https://github.com/IBM/coursera/blob/master/coursera_ai/week4/elephas_example.ipynb. Most clusters are training Deep Learning using Horovod or TensorFlow Parallel Training though. 
+
+# I have completed all 4 coursed of the the Advanced Data Science Specialization and received individual badges for each course. But I have not received the specialization badge yet. 
+
+This can take up to one month. If it takes longer, please let us know...
