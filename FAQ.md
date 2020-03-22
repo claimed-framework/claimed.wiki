@@ -160,3 +160,6 @@ By the time we've created the course the deep learning framework landscape was m
 # I have completed all 4 coursed of the the Advanced Data Science Specialization and received individual badges for each course. But I have not received the specialization badge yet. 
 
 This can take up to one month. If it takes longer, please let us know...
+
+# I don't see an option to add a notebook
+1st, please make sure you've created a project in Watson Studio. Then, sometimes this happens. Please go to your initials top right, then on "profiles and settings", then on "Apps". Then please add the "Watson Studio" in the "lite" plan
