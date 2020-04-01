@@ -1,6 +1,6 @@
 This tutorial walks you through setting up an account on the IBM Cloud and a project in Watson Studio such that you can use jupyter notebooks for your work.
 
-1. If you haven't been given a link to register already, please use the following link to create an IBM Cloud Account. It's completely for free, you don't need a credit card and the account never expires. => [http://ibm.biz/coursera](http://ibm.biz/skillsnetwork)
+1. If you haven't been given a link to register already, please use the following link to create an IBM Cloud Account. It's completely for free, you don't need a credit card and the account never expires. => [http://ibm.biz/skillsnetwork](http://ibm.biz/skillsnetwork)
 (Note: Please note that if you are using this link, your registration is tracked to skillsnetwork. This way you are indirectly supporting our courses.)
 
 In case you are getting an error like below, please try with an different email address before you contact support. E.g. a non - gmail address..
