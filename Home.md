@@ -1,1 +1,1 @@
-Welcome to the coursera wiki!
+Welcome to the skillsnetwork wiki!
