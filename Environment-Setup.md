@@ -9,7 +9,7 @@ Please follow the [text tutorial](https://github.com/IBM/coursera/wiki/Watson-St
 
 https://youtu.be/X2cgKWTQoaA?t=483
 
-2. How to submit your work to the Coursera grader
+2. How to submit your work to the grader
 
 https://www.youtube.com/watch?v=GcDo0Rwe06U
 
