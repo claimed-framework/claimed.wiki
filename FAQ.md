@@ -38,7 +38,7 @@ On a regularly basis (e.g. every week or so) I'm assessing the last submissions 
 
 # Usage Limit Reached (of Watson Studio Runtime)
 
-Currently there is only one free runtime environments available. The non-spark 1 CPU/4 GB RAM runtime without Spark. Please use this one exclusively. The notebooks are installing Spark for you
+Currently there is only one free runtime environments available. The non-spark 1 CPU/4 GB RAM runtime without Spark. Please use this one exclusively. The notebooks are installing Spark for you. Please have a look at https://github.com/IBM/skillsnetwork/wiki/Environment-Setup Video 3 to understand how to select the correct runtime environment
 
 
 # if there is anomaly in the data the reconstruction error will show that in that place something is wrong. But if the neural network sees it once and next time that shape/point appears, it will be treated as normal data. How can this thing can be overcome ?
