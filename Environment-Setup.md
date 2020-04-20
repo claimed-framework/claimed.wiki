@@ -1,7 +1,7 @@
 # IMPORTANT !!!!!!!!! There is no need for creating a Spark - Environment anymore since the notebook templates have been changed to run in a default NON-Spark Environment  IMPORTANT !!!!!!!!! 
 
 
-The following explains how to setup the environment for graded assignments and exercises in Coursera. Since things are changing fast we decided to keep this content up to date for all IBM Coursera courses outside Coursera.
+The following explains how to setup the environment for graded assignments and exercises in IBM's online courses. Since things are changing fast we decided to keep this content up to date for all IBM courses outside the learning platform.
 
 Please follow the [text tutorial](https://github.com/IBM/coursera/wiki/Watson-Studio-Setup) for setting up IBM Watson Studio, then
 
