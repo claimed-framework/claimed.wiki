@@ -163,3 +163,6 @@ This can take up to one month. If it takes longer, please let us know...
 
 # I don't see an option to add a notebook
 1st, please make sure you've created a project in Watson Studio. Then, sometimes this happens. Please go to your initials top right, then on "profiles and settings", then on "Apps". Then please add the "Watson Studio" in the "lite" plan
+
+# I'm feeling lost and confused, please help me!
+We fully understand that we expect a lot and that we throw a lot of information at you. We often get questions like: "I'm feeling lost and confused, please help me!" - This actually doesn't help. We need to know WHERE EXACTLY you feel lost and confused. So please tell us in which video or exercise. In case you have a problem with a notebook, please share it => https://github.com/IBM/coursera/wiki/FAQ#how-do-i-share-a-gist-of-my-notebook Please also include screenshots if necessary...  
