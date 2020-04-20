@@ -1,4 +1,4 @@
-# IMPORTANT !!!!!!!!! Please create a Spark 2.3 environment for now since the code provided is not yet properly running in Spark 2.4  IMPORTANT !!!!!!!!! 
+# IMPORTANT !!!!!!!!! There is no need for creating a Spark - Environment anymore since the notebook templates have been changed to run in a defaul NON-Spark Environment  IMPORTANT !!!!!!!!! 
 
 
 The following explains how to setup the environment for graded assignments and exercises in Coursera. Since things are changing fast we decided to keep this content up to date for all IBM Coursera courses outside Coursera.
