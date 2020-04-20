@@ -76,7 +76,9 @@ got to the assets tab of your project (closing the notebook first)
 
 in the notebooks table find your notebook
 
-find the 3 vertical dots on the left hand side and open the menue by clicking on it
+find the 3 vertical dots on the left hand side and open the menu by clicking on it
+
+in case you see a lock, first unlock the notebook then you will get the stop kernel option.
 
 select stop kernel (hint: sometimes you need to wait for 2-3 seconds until the option appears)
 
