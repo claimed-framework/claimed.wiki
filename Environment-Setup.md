@@ -9,7 +9,11 @@ Please follow the [text tutorial](https://github.com/IBM/coursera/wiki/Watson-St
 
 https://youtu.be/X2cgKWTQoaA?t=483
 
-2. How to submit your work to the grader
+2. Please make sure to use only 1 CPU (so you don't use up your free credits)
+
+https://youtu.be/X2cgKWTQoaA?t=330
+
+3. How to submit your work to the grader
 
 https://www.youtube.com/watch?v=GcDo0Rwe06U
 
