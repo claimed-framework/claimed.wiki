@@ -138,3 +138,8 @@ First of all, because this course is created by IBM - so of course some of the I
 
 # unsupported operand type(s) for +: 'range' and 'list'
 You might have copied code by typing it from what you have seen in a video. In python 3.x you need to explicitly cast a range to list by: list(range(n)). The templates are all updated, but not the videos, sorry for the inconvenience
+
+# how to handle missing values?
+* delete (rows containing at least one missing value in at least one column you need)
+* set to zero
+* impute (by considering nearby data points)
