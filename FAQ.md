@@ -140,9 +140,11 @@ First of all, because this course is created by IBM - so of course some of the I
 You might have copied code by typing it from what you have seen in a video. In python 3.x you need to explicitly cast a range to list by: list(range(n)). The templates are all updated, but not the videos, sorry for the inconvenience
 
 # how to handle missing values?
+
 * delete (rows containing at least one missing value in at least one column you need)
 * set to zero
 * impute (by considering nearby data points)
 
-# name 'sc' is not defined / name 'spark' is not defined
+
+# name 'sc' is not defined / name 'spark' is not defined
 As we are running in the free, non-spark notebooks, a spark test environment needs to be installed. This is done in all the templates you can find in GitHub. In case you start coding from scratch, please run the first four code cells of this notebook first: https://github.com/IBM/skillsnetwork/blob/master/coursera_bd/week4/a6_w4_assignment.ipynb
