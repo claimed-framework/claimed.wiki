@@ -148,3 +148,6 @@ You might have copied code by typing it from what you have seen in a video. In p
 
 # name 'sc' is not defined / name 'spark' is not defined
 As we are running in the free, non-spark notebooks, a spark test environment needs to be installed. This is done in all the templates you can find in GitHub. In case you start coding from scratch, please run the first four code cells of this notebook first: https://github.com/IBM/skillsnetwork/blob/master/coursera_bd/week4/a6_w4_assignment.ipynb
+
+# Where can we get notebook files used in all the videos?
+We've unfortunately lost some of them, so sorry. All we have is on https://github.com/IBM/skillsnetwork. Each course has it's own folder
