@@ -53,7 +53,9 @@ Watson Studio formerly included a free 1 CPU runtime. Unfortunately, this is not
 
 ![](https://github.com/IBM/coursera/raw/master/images/addenv.png)
 
-1. 
+1. Please name it "supertiny" and make sure you've selected type "Default" with "1 vCPU and 4 GB RAM" with software version "Default Python 3.6"
+
+![](https://github.com/IBM/coursera/raw/master/images/addenv2.png)
 
 Congratulations, this concludes the second part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
 
