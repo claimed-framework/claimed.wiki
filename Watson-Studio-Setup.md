@@ -69,7 +69,7 @@ Congratulations, this concludes the second part of the tutorial. Please take a m
 
 ![](https://github.com/IBM/coursera/raw/master/images/addtoprojectnotebook.png)
 
-3. In order to not use up your monthly free compute credits just select the "Default Python 3.6 Free" runtime
+3. In order to not use up only 0.5 CUH of your monthly 50 free CUH just select the "supertiny" runtime
 
 ![](https://github.com/IBM/coursera/raw/master/images/selectfreeruntime.png)
 
@@ -84,6 +84,19 @@ Congratulations, this concludes the second part of the tutorial. Please take a m
 6. Now you're ready to code!
 
 ![](https://github.com/IBM/coursera/raw/master/images/testnotebook.png)
+
+
+Congratulations, this concludes the third part of the tutorial. Please take a moment to follow through the next steps to learn how to stop an environment, just to make sure you are not consuming CUH in the background
+
+# Stopping unused environments
+
+1. From the project pages, please click on environments again
+
+![](https://github.com/IBM/coursera/raw/master/images/listenv.png)
+
+1. Under "Active environment runtimes" please click on the three dots and then on "Stop". Please make sure that all active runtimes have disappeared. 
+
+![](https://github.com/IBM/coursera/raw/master/images/stopenvs.png)
 
 This concludes this tutorial. 
 
