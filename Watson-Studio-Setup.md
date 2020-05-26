@@ -44,6 +44,11 @@ In case you are getting an error like below, please try with an different email 
 
 Congratulations, this concludes the first part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
 
+
+Congratulations, this concludes the second part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
+
+# Using jupyter notebooks in Watson Studio
+
 1. Please click on "Add to project"
 
 ![](https://github.com/IBM/coursera/raw/master/images/addtoproject.png)
