@@ -8,7 +8,7 @@ Once you are [logged in](https://dataplatform.cloud.ibm.com) to Watson Studio, p
 
 ![](https://github.com/IBM/coursera/raw/master/images/addtoprojectnotebook.png)
 
-3. In order to not use up your monthly free compute credits just select the "Default Python 3.6 Free" runtime
+3. In order to not use up only 0.5 CUH of your monthly 50 free CUH just select the "supertiny" runtime
 
 ![](https://github.com/IBM/coursera/raw/master/images/selectfreeruntime.png)
 
