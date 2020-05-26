@@ -159,5 +159,5 @@ We've unfortunately lost some of them, so sorry. All we have is on https://githu
 # Your account cannot be created at this time. Code: XXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
 We are currently investigating. It seems that some email addresses aren't working. Worst case, try to use https://temp-mail.org - as of now it works....
 
-# AssignementML4 / AssignmentSystemML: Permission denied when trying to make directory
+# AssignementML4 / AssignmentSystemML: Permission denied when trying to make directory
 Please make sure that you are running inside a "normal" runtime and NOT in a Apache Spark runtime from Watson Studio => https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup
