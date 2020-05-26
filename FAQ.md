@@ -38,7 +38,11 @@ On a regularly basis (e.g. every week or so) I'm assessing the last submissions 
 
 # Usage Limit Reached (of Watson Studio Runtime)
 
-Currently there is only one free runtime environments available. *The non-spark 1 CPU/4 GB RAM runtime without Spark. Please use this one exclusively.* The notebooks are installing Spark for you. Please have a look at https://github.com/IBM/skillsnetwork/wiki/Environment-Setup Video 3 to understand how to select the correct runtime environment
+Watson Studio formerly included a free 1 CPU runtime. Unfortunately, this is not the case anymore. Fortunately, you get 50 capacity unit hours (CUH) for free usage every month and the smallest environment only consumes 0.5 per hours. This means you get 100 hours of free usage per month. Please make sure you've followed the [tutorial](https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup), especially the [part](https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup#create-1-cpu--4-gb-ram-environment) which tells you how to [create](https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup#create-1-cpu--4-gb-ram-environment) and [use](https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup#using-jupyter-notebooks-in-watson-studio) the "supertiny" environment. Please use this one exclusively.* The notebooks are installing Spark for you. In case you have used up your CUH's for this month there are the following options:
+
+1. Upgrade your IBM Cloud account (requires a Credit Card), but you get US$200 for free which you can use. But take care of your consumption then as anything exeeding US$200 will be debited to your card
+1. Wait until the period ends and your CUH renew
+1. Create a new IBM Cloud Account on ibm.biz/skillsnetwork using a different email id (https://temp-mail.org is your friend :)
 
 
 # if there is anomaly in the data the reconstruction error will show that in that place something is wrong. But if the neural network sees it once and next time that shape/point appears, it will be treated as normal data. How can this thing can be overcome ?
