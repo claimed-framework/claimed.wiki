@@ -155,3 +155,6 @@ As we are running in the free, non-spark notebooks, a spark test environment nee
 
 # Where can we get notebook files used in all the videos?
 We've unfortunately lost some of them, so sorry. All we have is on https://github.com/IBM/skillsnetwork. Each course has it's own folder
+
+# Your account cannot be created at this time. Code: XXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+We are currently investigating. It seems that some email addresses aren't working. Worst case, try to use https://temp-mail.org - as of now it works....
