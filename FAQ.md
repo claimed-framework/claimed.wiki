@@ -95,7 +95,7 @@ Systemml is not installed properly, please follow the instructions to the tack p
 Please try different browsers or computers, private browser windows or clear cache, if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact - in case you can't find a way to contact them please use https://learner.coursera.help/hc/en-us/articles/360024928831-Chat-with-us and the chat box bottom right
 
 # Usage limit reached
-The 1 vCPU core / 4 GB main memory run-time is free forever, so you can use it as much and long as you want. All other run-times consume capacity unit hours (CUH) of which you have 50 for free each month. Please make sure you use only the free environment which is explained here => https://github.com/IBM/skillsnetwork/wiki/Environment-Setup
+Please have a look at [this](https://github.com/IBM/skillsnetwork/wiki/FAQ#usage-limit-reached-of-watson-studio-runtime) entry
 
 # invalid Email Or Token
 Please make sure you only change email and token variables and not the key variable. Please make sure you obtain the token from the coursera's grader page
