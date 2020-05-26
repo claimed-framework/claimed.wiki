@@ -1,5 +1,7 @@
 This tutorial walks you through setting up an account on the IBM Cloud and a project in Watson Studio such that you can use jupyter notebooks for your work.
 
+# Create IBM Cloud Account / Configure Watson Studio
+
 1. If you haven't been given a link to register already, please use the following link to create an IBM Cloud Account. It's completely for free, you don't need a credit card and the account never expires. => [http://ibm.biz/skillsnetwork](http://ibm.biz/skillsnetwork)
 (Note: Please note that if you are using this link, your registration is tracked to skillsnetwork. This way you are indirectly supporting our courses.)
 
@@ -44,6 +46,14 @@ In case you are getting an error like below, please try with an different email 
 
 Congratulations, this concludes the first part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
 
+# Create 1 CPU / 4 GB RAM environment
+Watson Studio formerly included a free 1 CPU runtime. Unfortunately, this is not the case anymore. Fortunately, you get 50 capacity unit hours (CUH) for free usage every month and the smallest environment only consumes 0.5 per hours. This means you get 100 hours of free usage per month.
+
+1. On the project page, please click on "Environments" and then on "New Environment Definition"
+
+![](https://github.com/IBM/coursera/raw/master/images/addenv.png)
+
+1. 
 
 Congratulations, this concludes the second part of the tutorial. Please take a moment to follow through the next steps to learn how you can use Watson Studio jupyter notebooks.
 
