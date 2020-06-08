@@ -1,3 +1,6 @@
+# How to get started?
+Please make sure to follow the tutorial to the tack, otherwise you might run into errors: https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup
+
 # Why is the setup of the learning environment so complicated?
 
 Using a complex cloud environment is complicated. Initially, we thought that learners this way get a real feeling how Data Science projects in the Cloud look like. But we've received quite a few complaints, therefore we have removed all requirements for generating data and provide all notebooks to point to a data source with pre-poulated data
