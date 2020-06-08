@@ -95,7 +95,14 @@ select stop kernel (hint: sometimes you need to wait for 2-3 seconds until the o
 Systemml is not installed properly, please follow the instructions to the tack provided in the notebook
 
 # I have a problem with the user interface from Coursera, e.g. buttons not working etc..
-Please try different browsers or computers, private browser windows or clear cache, if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact - in case you can't find a way to contact them please use https://learner.coursera.help/hc/en-us/articles/360024928831-Chat-with-us and the chat box bottom right
+please try:
+* reboot
+* delete cookies
+* use other browser
+* use other computer
+* start over using a different email id 
+
+if problem persists, please open a ticket with coursera https://www.coursera.org/about/contact - in case you can't find a way to contact them please use https://learner.coursera.help/hc/en-us/articles/360024928831-Chat-with-us and the chat box bottom right
 
 # Usage limit reached
 Please have a look at [this](https://github.com/IBM/skillsnetwork/wiki/FAQ#usage-limit-reached-of-watson-studio-runtime) entry
