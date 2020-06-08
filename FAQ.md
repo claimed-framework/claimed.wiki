@@ -161,3 +161,6 @@ We are currently investigating. It seems that some email addresses aren't workin
 
 # AssignementML4 / AssignmentSystemML: Permission denied when trying to make directory
 Please make sure that you are running inside a "normal" runtime and NOT in a Apache Spark runtime from Watson Studio => https://github.com/IBM/skillsnetwork/wiki/Watson-Studio-Setup
+
+# TypeError: can only concatenate list (not "range") to list
+Please use : [101] + list(range(100))
