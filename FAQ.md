@@ -174,3 +174,6 @@ Please make sure that you are running inside a "normal" runtime and NOT in a Apa
 
 # TypeError: can only concatenate list (not "range") to list
 Please use : [101] + list(range(100))
+
+# I'm an IBMer, do I have to pay for the courses?
+yes
