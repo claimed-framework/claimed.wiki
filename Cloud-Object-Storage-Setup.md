@@ -10,4 +10,7 @@ You can create a standard plan Cloud Object Storage Service [here](https://cloud
 
 If you are fine with the 5 GB storage limitation just work with the free COS.
 
-1. To access it, in IBM Cloud Pak for Data, while you have your notebook open, click in the "data" icon top right, then click on "drag and drop files here to upload"
+1. To access it, in IBM Cloud Pak for Data, on the project page, please click on settings:
+
+2. Then please click on Storage->"Manage in IBM Cloud"
+
