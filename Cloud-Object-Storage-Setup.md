@@ -36,7 +36,7 @@ If you are fine with the 5 GB storage limitation just work with the free COS.
 
 ![](https://github.com/IBM/coursera/raw/master/images/cos2nb7.png)
 
-7. Click on "New Credential". Leave the default, but please enable "Include HMAC Credential". Then click on add
+7. Click on "New Credential". Leave the default, but please enable under advanced options,  "Include HMAC Credential". Then click on add
 
 ![](https://github.com/IBM/coursera/raw/master/images/cos2nb8.png)
 
