@@ -26,12 +26,19 @@ If you are fine with the 5 GB storage limitation just work with the free COS.
 
 ![](https://github.com/IBM/coursera/raw/master/images/cos2nb4.png)
 
-4. Click on "Next" and note down the auto-generated bucket name
+4. Click on "Next" and note down the auto-generated bucket name and assignt it to the "bucket_name" in the notebook
 
-5. Then again, click on "Next", then click on "View Bucket configuration"
+5. Then again, click on "Next", then click on "View Bucket configuration". Please note down the public endpoint and assign it to the "endpoint" variable in the notebook
 
-6. Click on Buckets and find your newly created bucket. Then click on it
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb6.png)
 
-![](https://github.com/IBM/coursera/raw/master/images/cos2nb5.png)
+6. Click on "Service Credentials"
 
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb7.png)
+
+7. Click on "New Credential". Leave the default, but please enable "Include HMAC Credential". Then click on add
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb7.png)
+
+8
 7. 
