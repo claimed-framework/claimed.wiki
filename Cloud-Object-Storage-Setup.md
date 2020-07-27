@@ -12,5 +12,26 @@ If you are fine with the 5 GB storage limitation just work with the free COS.
 
 1. To access it, in IBM Cloud Pak for Data, on the project page, please click on settings:
 
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb1.png)
+
 2. Then please click on Storage->"Manage in IBM Cloud"
 
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb2.png)
+
+3. Click on "Create Bucket"
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb3.png)
+
+4. Click on "Quick start"
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb4.png)
+
+4. Click on "Next" and note down the auto-generated bucket name
+
+5. Then again, click on "Next", then click on "View Bucket configuration"
+
+6. Click on Buckets and find your newly created bucket. Then click on it
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb5.png)
+
+7. 
