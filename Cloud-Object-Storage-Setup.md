@@ -38,7 +38,12 @@ If you are fine with the 5 GB storage limitation just work with the free COS.
 
 7. Click on "New Credential". Leave the default, but please enable "Include HMAC Credential". Then click on add
 
-![](https://github.com/IBM/coursera/raw/master/images/cos2nb7.png)
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb8.png)
 
-8
-7. 
+8. Expand on the newly created service credential and copy-paste the entire contents
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb9.png)
+
+9. Paste the contents of the credentials to the notebook, please make sure that the final result looks similar to the following screen shot (e.g. that also endpoint and bucket_name has been set)
+
+![](https://github.com/IBM/coursera/raw/master/images/cos2nb10.png)
