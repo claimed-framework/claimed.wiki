@@ -176,4 +176,4 @@ Please make sure that you are running inside a "normal" runtime and NOT in a Apa
 Please use : [101] + list(range(100))
 
 # I'm an IBMer, do I have to pay for the courses?
-yes. but you can take it in audit mode. just click on enroll and then there is a small link for audit mode (despite the big button) - so watch out for it
+yes. but you can take it in audit mode. just click on enroll and then there is a small link for audit mode (despite the big button) - so watch out for it. Also IBMers and non-IBMers can get one month for free here: http://ibm.biz/community-coursera
