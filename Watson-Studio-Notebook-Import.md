@@ -1,5 +1,7 @@
 Once you are [logged in](https://dataplatform.cloud.ibm.com) to Watson Studio, please follow these steps to import a notebook from GitHub
 
+Hint: In case you don't have an account yet, please create on [here](http://ibm.biz/skillsnetwork) - your registrations counts towards the course and helps financing it :) You are free to use [this](https://cloud.ibm.com/registration) link if you wish that your registration isn't counted towards the course. 
+
 1. Please click on "Add to project"
 
 ![](https://github.com/IBM/coursera/raw/master/images/addtoproject.png)
